@@ -32,7 +32,7 @@ jobs:
           
           # Connect to Tailscale network
           Start-Sleep -Seconds 5
-          & "C:\Program Files\Tailscale\tailscale.exe" up --authkey="tskey-api-kFxcqQKEpV11CNTRL-rjtcJwXMkvUKzvhv7dFuuUGRrJ7Fea43" --hostname="github-rdp-server"
+          & "C:\Program Files\Tailscale\tailscale.exe" up --authkey="tskey-api-kaGHtUTRGB11CNTRL-uBSGDaeiYsdrfysMcV6BsdvR214GtcnG" --hostname="github-rdp-server"
           
           Start-Sleep -Seconds 8
           
